@@ -1,0 +1,24 @@
+<div class="container mt-4">
+  <h3>Mon profil</h3>
+
+  <div *ngIf="message" class="alert alert-info">{{ message }}</div>
+
+  <form (ngSubmit)="save()">
+    <div class="mb-3">
+      <label class="form-label">Nom</label>
+      <input class="form-control" [(ngModel)]="user.name" name="name" required />
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input class="form-control" [(ngModel)]="user.email" name="email" required type="email" />
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Nouveau mot de passe (laisser vide pour ne pas changer)</label>
+      <input class="form-control" [(ngModel)]="user.password" name="password" type="password" />
+    </div>
+
+    <button class="btn btn-primary" type="submit">Enregistrer</button>
+  </form>
+</div>

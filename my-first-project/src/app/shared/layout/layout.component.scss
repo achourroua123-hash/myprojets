@@ -1,0 +1,22 @@
+.layout-header {
+  background: linear-gradient(90deg, #0f172a, #2563eb);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.layout-header a {
+  color: white;
+  text-decoration: none;
+}
+
+.layout-footer {
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.1rem;
+}

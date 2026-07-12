@@ -1,0 +1,31 @@
+<div class="login-page d-flex align-items-center justify-content-center">
+  <div class="login-card p-4 shadow-lg">
+    <div class="login-header text-center mb-4">
+      <h1>ADMIN LOGIN</h1>
+      <div class="login-separator"></div>
+    </div>
+
+    <div *ngIf="errorMessage" class="alert alert-danger">{{ errorMessage }}</div>
+
+    <div class="form-group mb-3 position-relative">
+      <i class="bi bi-person-fill input-icon"></i>
+      <input type="email" class="form-control form-control-lg ps-5" placeholder="Email" [(ngModel)]="email" [ngModelOptions]="{standalone: true}">
+    </div>
+
+    <div class="form-group mb-4 position-relative">
+      <i class="bi bi-lock-fill input-icon"></i>
+      <input type="password" class="form-control form-control-lg ps-5" placeholder="Password" [(ngModel)]="password" [ngModelOptions]="{standalone: true}">
+    </div>
+
+    <button class="btn btn-light btn-lg w-100 text-dark mb-3" (click)="login()">LOGIN</button>
+
+    <div class="d-flex justify-content-between align-items-center">
+      <div>
+        <a class="text-white text-decoration-none" routerLink="/register">Créer un compte</a>
+      </div>
+      <div>
+        <a class="text-white text-decoration-none" routerLink="/forgot">Forget password?</a>
+      </div>
+    </div>
+  </div>
+</div>

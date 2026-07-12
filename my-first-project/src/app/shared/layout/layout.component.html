@@ -1,0 +1,39 @@
+<header class="layout-header" *ngIf="showHeader">
+  <div class="container d-flex justify-content-between align-items-center py-3">
+    <div class="brand"><i class="bi bi-building me-2"></i>{{ projectName }}</div>
+    <nav class="d-flex gap-3 align-items-center">
+      <a routerLink="/">Accueil</a>
+      <ng-container *ngIf="isAuthenticated; else guestLinks">
+        <a routerLink="/dashboard">Dashboard</a>
+        <a routerLink="/employees">Employés</a>
+
+        <div class="dropdown">
+          <a class="d-flex align-items-center dropdown-toggle text-decoration-none" href="#" role="button" id="profileMenu" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-person-circle me-1" style="font-size:1.3rem"></i>
+            <span class="me-2">{{ userName }}</span>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="profileMenu">
+            <li><a class="dropdown-item" routerLink="/profile">Voir profil</a></li>
+            <li><a class="dropdown-item" routerLink="/profile">Modifier profil</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#" (click)="logout()">Déconnecter</a></li>
+          </ul>
+        </div>
+      </ng-container>
+      <ng-template #guestLinks>
+        <a routerLink="/login">Connexion</a>
+        <a routerLink="/register">Inscription</a>
+      </ng-template>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="layout-footer" *ngIf="showFooter">
+  <div class="container py-3 text-center text-muted">
+    © 2026 Office HR — Gestion moderne des employés
+  </div>
+</footer>

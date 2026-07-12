@@ -1,0 +1,64 @@
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #1f3cef 0%, #0d1d7e 70%, #0e3c99 100%);
+  padding: 2rem;
+}
+
+.login-card {
+  width: 420px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 24px;
+  color: white;
+}
+
+.login-header h1 {
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+.login-separator {
+  height: 3px;
+  width: 100px;
+  background: white;
+  margin: 1rem auto 0;
+  border-radius: 999px;
+}
+
+.input-icon {
+  position: absolute;
+  top: 50%;
+  left: 18px;
+  transform: translateY(-50%);
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.1rem;
+}
+
+.form-control {
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  height: 56px;
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.form-control:focus {
+  background: rgba(255, 255, 255, 0.14);
+  box-shadow: none;
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.btn-light {
+  font-weight: 700;
+}
+
+a {
+  color: #ffffff;
+}

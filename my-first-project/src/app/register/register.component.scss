@@ -1,0 +1,36 @@
+.register-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0f2eb4 0%, #1654b8 45%, #6ca1ff 100%);
+  padding: 2rem;
+}
+
+.register-card {
+  width: 760px;
+  max-width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 24px;
+}
+
+.register-card h2 {
+  font-weight: 700;
+}
+
+.register-card p {
+  color: #6c757d;
+}
+
+.form-control {
+  border-radius: 14px;
+  height: 56px;
+  border: 1px solid #dfe3ee;
+  box-shadow: none;
+}
+
+.btn-primary {
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+}
+
+a {
+  text-decoration: none;
+}

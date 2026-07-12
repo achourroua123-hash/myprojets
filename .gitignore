@@ -1,0 +1,32 @@
+# Node modules
+node_modules/
+
+# Angular build output
+my-first-project/dist/
+my-first-project/.angular/
+my-first-project/out-tsc/
+my-first-project/npm-debug.log*
+my-first-project/package-lock.json
+my-first-project/yarn.lock
+my-first-project/.sass-cache/
+my-first-project/coverage/
+
+# Laravel / PHP
+office-app/vendor/
+office-app/node_modules/
+office-app/.idea/
+office-app/.vscode/
+office-app/vendor/
+office-app/.env
+office-app/.phpunit.result.cache
+office-app/storage/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
